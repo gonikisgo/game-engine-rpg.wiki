@@ -8,7 +8,7 @@ The goal of the project is to make Role-Play-Game engine in Java as part of univ
 
 2D RPG engine give you an opportunity to create your own Role-Play-Game. Each level can be created with levels’ constructor. Also, game engine support loading game’s objects with their properties and locations on map from ._json_ file. In the end of the game RPG engine will create an output _.json_ file with all objects’ actual logs.
 
-<img width="1263" alt="LevelConstructor" src="https://user-images.githubusercontent.com/90570915/176463546-5b56c878-12cc-4119-9f84-751e5d072323.png">
+<img width="912" alt="constructor" src="https://user-images.githubusercontent.com/90570915/176953105-0efff3d7-d79b-4a20-b84a-f3f68f122f30.png">
 
 **Levels’ constructor options:**
 
@@ -76,7 +76,9 @@ To create level with levels' constructor and start new game - press New game.
 
 To load an existing game - press Load game.
 
-<img width="1307" alt="Game" src="https://user-images.githubusercontent.com/90570915/176463676-b0cac52f-abf2-4540-b6e5-4fba2a65b831.png">
+<img width="752" alt="menu" src="https://user-images.githubusercontent.com/90570915/176953305-8cc33ba1-9187-4ace-8769-b71bfacd9dca.png">
+
+<img width="912" alt="game" src="https://user-images.githubusercontent.com/90570915/176953743-7b24f5c5-0fa5-4db5-bed8-d4e5072d48b3.png">
 
 Walk
 
@@ -87,11 +89,14 @@ Walk
 
 Fight
 
-* **P** – attack
+* **↑** – attack up
+* **↓** – attack down
+* **←** – attack left
+* **→** – attack right
 
 All other control is available through game window’s menu
 
-* **↑**, **↓**, **←**, **→** – choosing
-* **Return** (**Enter**) – accept
-
-To finish game and save progress - press Save game and exit.
+* **P** – selecting weapon from inventory
+* **O** – selecting weapon from the shop
+* **Enter** – accept weapon buying
+* **Y** – save game and exit
